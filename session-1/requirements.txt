@@ -1,0 +1,9 @@
+jupyterlab
+matplotlib
+numpy
+scikit-learn
+tiktoken
+sentence-transformers
+transformers
+torch
+bertviz
