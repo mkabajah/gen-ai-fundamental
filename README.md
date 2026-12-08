@@ -1,6 +1,6 @@
-# Gen-AI Fundamentals · Eastech AI Accelerator
+# Gen-AI Fundamentals · AI Accelerator
 
-Hands-on labs for the **Gen-AI Foundations** block of the Eastech AI Accelerator, by Mohammad Kabajah.
+Hands-on labs for the **Gen-AI Foundations** block of the AI Accelerator program, by Mohammad Kabajah.
 Every lab runs in **Google Colab** (one click, no installation) and needs **no API key**.
 
 | Session | Topic | Labs |
