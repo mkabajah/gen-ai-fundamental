@@ -6,7 +6,7 @@ Every lab runs in **Google Colab** (one click, no installation) and needs **no A
 | Session | Topic | Labs |
 |---|---|---|
 | **1** | **AI & Generative AI foundations · How LLMs work** — tokens, embeddings, next-token prediction, attention, temperature, context window, hallucination | [session-1](session-1/) |
-| 2 | From a raw model to a real system — prompt & context engineering, RAG, memory | coming soon |
+| **2** | **From a smart model to a useful system** — prompt & context engineering, RAG, memory | [session-2](session-2/) |
 | 3 | From words to actions — tools, MCP, skills, agents, harnesses, guardrails, evals | coming soon |
 
 ## Start here

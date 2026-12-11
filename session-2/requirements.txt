@@ -1,0 +1,6 @@
+transformers
+accelerate
+torch
+sentence-transformers
+tiktoken
+numpy
