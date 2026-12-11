@@ -37,6 +37,21 @@ One picture. Start from the *master architecture* slide: user → harness → mo
 ## Part 3 · Bonus
 Remove one component. What breaks? Can something else partly replace it?
 
+## How it will be reviewed
+| Criterion | Weak | Strong |
+|---|---|---|
+| **Requirement → layer** | Lists technologies | Every component points to a requirement in Part 1 |
+| **Why** | “Because it’s best practice” | Names the limitation of the simpler option |
+| **Trade-offs** | None, or “it may be slow” | Specific: cost, latency, privacy, failure modes |
+| **Safety** | Not mentioned | At least one guardrail and a human approval point |
+| **Quality** | “We’ll test it” | At least 3 test questions and what a correct answer looks like (evals) |
+
+## Before you submit
+- [ ] All 10 rows in Part 1 are filled, including the trade-off column
+- [ ] Every box in the drawing has a label that points to a requirement
+- [ ] You marked where a human must approve
+- [ ] You wrote 3 test questions that would catch a lazy design
+
 ## What a strong answer looks like
 * Every component is there **because of a requirement**, not because it sounds advanced.
 * Trade-offs are honest: cost, latency, privacy, things that can go wrong.
