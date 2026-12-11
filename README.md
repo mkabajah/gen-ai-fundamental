@@ -6,8 +6,8 @@ Every lab runs in **Google Colab** (one click, no installation) and needs **no A
 | Session | Topic | Labs |
 |---|---|---|
 | **1** | **AI & Generative AI foundations · How LLMs work** — tokens, embeddings, next-token prediction, attention, temperature, context window, hallucination | [session-1](session-1/) |
-| **2** | **From a smart model to a useful system** — prompt & context engineering, RAG, memory | [session-2](session-2/) |
-| 3 | From words to actions — tools, MCP, skills, agents, harnesses, guardrails, evals | coming soon |
+| **2** | **From a smart model to agents** — prompt & context engineering, RAG, memory, tools, MCP, skills, agents, guardrails | [session-2](session-2/) |
+| 3 | Continues Session 2 from wherever it stopped (agents, harnesses, guardrails, evals) | [session-2](session-2/) |
 
 ## Start here
 1. Open **[session-1](session-1/)** and read its README.
