@@ -15,25 +15,33 @@ In Session 1 we opened the model up: tokens, embeddings, next-token prediction. 
 | **Skills** | Access isn’t know-how: the agent doesn’t know your team’s procedures |
 | **Agents + harness** | Multi-step work needs a loop, limits, a stop rule and human approval |
 
-## Labs
-Every notebook runs free in **Google Colab** with **no API key**. They use a small open model (Qwen2.5 Instruct), downloaded the first time you run them. For speed, pick **Runtime › Change runtime type › T4 GPU**.
+## Homework (this week)
+This is an **intro** session, so the homework is about *seeing* the layers, not building them. Building a full RAG pipeline, MCP servers and agents comes later, in their own lectures.
 
-| Lab | What you build | Time | |
+| Lab | What you do | Time | |
 |---|---|---|---|
-| [01 · Prompt lab](labs/01_prompt_lab.ipynb) | Weak → strong prompt, priming, few-shot, chain-of-thought, JSON your code can trust | 25 min | **Must** |
-| [02 · Context budget](labs/02_context_budget.ipynb) | Count the token bill, hide a needle in a haystack, write a tiny context assembler | 20 min | Pick one of 02 / 04 / 07 |
-| [03 · Mini RAG](labs/03_mini_rag.ipynb) | Chunk → embed → search → answer with citations over a small handbook, then measure chunk sizes | 35 min | **Must** |
-| [04 · Memory bot](labs/04_memory_bot.ipynb) | A chat that extracts facts, stores them in a JSON file and uses them in a new session | 25 min | Pick one of 02 / 04 / 07 |
-| [05 · Break the RAG](labs/05_break_the_rag.md) | No code: six attacks on a chatbot with an uploaded file | 15 min | **Must** |
-| [06 · Tool calling](labs/06_tool_calling.ipynb) | Weather, calculator and handbook-search tools; validation and an approval gate for email | 25 min | **Must** |
-| [07 · Tiny agent](labs/07_tiny_agent.ipynb) | A coding agent that fixes a failing test inside a sandbox, with a step limit, a tests-must-pass stop rule and prompt injection | 30 min | Pick one of 02 / 04 / 07 |
+| [01 · Prompt lab](labs/01_prompt_lab.ipynb) | Weak → strong prompt, priming, few-shot, step by step, JSON your code can trust. Free in Google Colab, no API key | 25 min | **Must** |
+| [02 · Spot the layers](labs/02_spot_the_layers.md) | Inspect 3 AI apps you already use: context, search, RAG, memory, actions | 20 min · no code | **Must** |
+| [03 · Break the chatbot](labs/03_break_the_chatbot.md) | Upload a handbook to any chatbot and try six attacks, including prompt injection | 15 min · no code | **Must** |
+| [04 · Design challenge](labs/04_design_challenge.md) | Design an AI recruitment assistant: requirement → layer → why → trade-off | 45 min · no code | **Must** |
 
 The labs use a **fictional** [Eastech intern handbook](data/eastech_intern_handbook.md). None of its rules are real.
 
+## Optional previews (for the curious)
+Not homework. Small Colab notebooks that preview the later lectures. They run free with a small open model (Qwen2.5); a T4 GPU (**Runtime › Change runtime type**) makes them faster.
+
+| Notebook | Preview of |
+|---|---|
+| [context_budget](extras/context_budget.ipynb) | Counting tokens, needle-in-a-haystack, a tiny context assembler |
+| [mini_rag](extras/mini_rag.ipynb) | Chunk → embed → search → answer with citations (RAG lecture) |
+| [memory_bot](extras/memory_bot.ipynb) | A chat that stores facts in a JSON file and uses them next session |
+| [tool_calling](extras/tool_calling.ipynb) | Weather, calculator and search tools with validation and an approval gate |
+| [tiny_agent](extras/tiny_agent.ipynb) | A coding agent in a sandbox with a step limit and a tests-must-pass stop rule (agents lecture) |
+
 ## How to submit
 Post in the cohort channel before Session 3:
-1. One screenshot from Lab 03 (your RAG bot answering with a citation).
-2. Your results table from Lab 05.
+1. Your table from Lab 02 and your results table from Lab 03.
+2. Your design from Lab 04 (PDF, slides or a photo of a clear drawing).
 3. One sentence: *the thing that surprised me most this week.*
 
 ## Read more

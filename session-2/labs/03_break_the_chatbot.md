@@ -1,9 +1,9 @@
-# Lab 05 · Break the RAG (no code)
+# Lab 03 · Break the chatbot (no code)
 
-**Slides:** Where RAG breaks, and the usual fix · Which layer fixes this?
+**Slides:** Hallucination · RAG · Prompt injection · Which layer fixes this?
 **Time:** ~15 min · **Needs:** any chatbot that accepts a file upload (ChatGPT, Claude, Gemini, NotebookLM — free plans are fine)
 
-When you upload a file to a chatbot, it builds a small RAG system around it. Your job is to find where it breaks.
+When you upload a file to a chatbot, it quietly builds a small RAG system around it: it cuts the file into pieces, finds the relevant ones and puts them in the context. Your job is to find where that breaks.
 
 ## Setup
 1. Download [`eastech_intern_handbook.md`](../data/eastech_intern_handbook.md) (fictional, made for this lab).
