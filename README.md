@@ -7,7 +7,7 @@ Every lab runs in **Google Colab** (one click, no installation) and needs **no A
 |---|---|---|
 | **1** | **AI & Generative AI foundations · How LLMs work** — tokens, embeddings, next-token prediction, attention, temperature, context window, hallucination | [session-1](session-1/) |
 | **2** | **From a smart model to agents** — prompt & context engineering, RAG, memory, tools, MCP, skills, agents, guardrails | [session-2](session-2/) |
-| 3 | Continues Session 2 from wherever it stopped (agents, harnesses, guardrails, evals) | [session-2](session-2/) |
+| **3** | **From discovery to a PRD** — the engineer in the AI era, the Forward Deployed Engineer, SCOPE & 5 Whys, Jobs To Be Done, MoSCoW + VALUE, AI requirements, writing a PRD · team project: Eastech Recruitment System · personal project: your website | [session-3](session-3/) |
 
 ## Start here
 1. Open **[session-1](session-1/)** and read its README.
