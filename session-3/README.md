@@ -25,7 +25,8 @@ When AI can write the code, the scarce skill is knowing **what** to build and wr
   | **Match** | Match trainees to jobs; connect them with referrers inside the company | Trainees, referrers |
   | **Coach** | Mock interviews with volunteers from companies; interview prep and scheduling | Trainees, mock interviewers |
   | **Place** | Track applications and hires; metrics that show which training Eastech should provide | Eastech staff |
- Your client is **Eastech staff and your instructor**. The project runs until the end of the course and you present it at **Demo Day**.
+
+  Your client is **Eastech staff and your instructor**. The project runs until the end of the course and you present it at **Demo Day**.
 * **Personal project · your website.** Your proof of work for recruiters. It runs in parallel, at your own pace. Ship it as early as you can, and no later than Demo Day.
 
 ## Homework (this week)
