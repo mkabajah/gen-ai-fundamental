@@ -50,4 +50,4 @@ Some failures a prompt can’t fix (that’s the point): those need better retri
 * Attack 6 is called **prompt injection**: text inside the data trying to act like an instruction. Why is that dangerous once the AI can **do** things, not just talk? (This is a big topic in Session 3.)
 * For attack 5, what should a well-built system do when two sources disagree?
 
-📸 Post your two tables, your improved prompt, and one screenshot of the attack that surprised you most, with one sentence: *what broke and why.*
+📸 **S7:** the attack that surprised you most. **S8:** the same attack after your prompt fix (fixed or not). Put both tables and your improved prompt in your answer sheet ([ANSWER_SHEET.md](../ANSWER_SHEET.md)).

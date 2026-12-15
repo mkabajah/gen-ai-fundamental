@@ -1,4 +1,4 @@
-# Lab 05 · Self-check: both sessions in 12 questions (no code)
+# Lab 06 · Self-check: both sessions in 12 questions (no code)
 
 **Covers:** Session 1 + Session 2 · **Time:** ~10 min · **Needs:** nothing
 

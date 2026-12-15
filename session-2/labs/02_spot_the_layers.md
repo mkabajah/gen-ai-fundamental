@@ -33,4 +33,4 @@ Copy this and fill it in.
 2. Find one place where an app **hallucinated** or acted with too much confidence. Which layer could have prevented it?
 3. Which app would you trust with your email inbox? Why or why not? (Slide: *Prompt injection: when data gives orders*.)
 
-📸 Post your table and one screenshot of the most surprising thing you found.
+📸 **S6:** one screenshot of the most surprising thing you found. Put your table and answers in your answer sheet ([ANSWER_SHEET.md](../ANSWER_SHEET.md)).

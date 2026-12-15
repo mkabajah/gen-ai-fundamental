@@ -1,4 +1,4 @@
-# Lab 06 · Stretch: write a rules file for an AI coding assistant (optional, no code)
+# Lab 07 · Stretch: write a rules file for an AI coding assistant (optional, no code)
 
 **Covers:** Prompt · Context · Memory · Skills · **Time:** ~20 min · **Optional**
 
@@ -26,7 +26,7 @@ Pick a project you know (a uni project, your graduation project, or the code you
 ```
 
 ## Then answer (3 lines)
-1. Which line would you **cut** if the file had to be 10 lines? Why is shorter often better here? (Slide: *Context budget*.)
+1. Which line would you **cut** if the file had to be 10 lines? Why is shorter often better here? (Slide: *The context window is a budget*.)
 2. Which of your rules is really a **procedure** that deserves its own skill instead of a line in this file?
 3. Which rule should be **enforced by the harness** (a hook, a test, a permission) instead of trusted to the model?
 

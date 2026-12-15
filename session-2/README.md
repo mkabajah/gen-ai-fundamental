@@ -18,16 +18,19 @@ In Session 1 we opened the model up: tokens, embeddings, next-token prediction. 
 ## Homework (this week)
 This is an **intro** session, so the homework is about *seeing* the layers, not building them. Building a full RAG pipeline, MCP servers and agents comes later, in their own lectures.
 
+**Start here:** copy the [answer sheet](ANSWER_SHEET.md). Every lab tells you which questions to answer and which screenshots (📸 S1–S8) to take.
+
 | Lab | What you do | You practise | Time | |
 |---|---|---|---|---|
-| [01 · Prompt lab](labs/01_prompt_lab.ipynb) | Warm-up on tokens and sampling, then weak → strong prompt, priming, few-shot, step by step, JSON your code can trust. Free in Google Colab, no API key | Tokens · sampling · prompting | 30 min | **Must** |
-| [02 · Spot the layers](labs/02_spot_the_layers.md) | Inspect 3 AI apps you already use: context, search, RAG, memory, actions | Context · RAG · memory · tools | 20 min · no code | **Must** |
-| [03 · Break the chatbot, then fix it](labs/03_break_the_chatbot.md) | Seven attacks on a chatbot with an uploaded handbook, then fix what you can with a better prompt | Hallucination · RAG · injection · prompting | 25 min · no code | **Must** |
-| [04 · Design challenge](labs/04_design_challenge.md) | Design an AI recruitment assistant: requirement → layer → why → trade-off | All layers · harness · guardrails · evals | 45 min · no code | **Must** |
-| [05 · Self-check](labs/05_self_check.md) | 12 questions on both sessions, answers included | Everything | 10 min · no code | **Must** |
-| [06 · Rules file](labs/06_stretch_rules_file.md) | Write an `AGENTS.md` for a project you know | Context · memory · skills | 20 min · no code | Stretch |
+| [01 · Prompt & context lab](labs/01_prompt_lab.ipynb) | **Run it** in Colab: tokens and sampling, weak → strong prompt, few-shot, JSON, then the model with no / right / wrong context, and a first tool call | Tokens · sampling · prompting · context · tools | 40 min | **Must** |
+| [02 · Spot the layers](labs/02_spot_the_layers.md) | **See it**: inspect 3 AI apps you already use with 6 checks | Context · RAG · memory · tools | 20 min · no code | **Must** |
+| [03 · Break it, fix it](labs/03_break_the_chatbot.md) | **Break it**: 7 attacks on a chatbot with our handbook, then fix what you can with a better prompt | Hallucination · RAG · injection · prompting | 25 min · no code | **Must** |
+| [04 · Design challenge](labs/04_design_challenge.md) | **Design it**: an AI recruitment assistant, requirement → layer → why → trade-off | All layers · guardrails · evals | 45 min · no code | **Must** |
+| [05 · When to use what](labs/05_when_to_use_what.md) | **Decide**: 15 real scenarios, 10 true-or-false, order the layers, explain it to a friend | Choosing the right layer | 30 min · no code | **Must** |
+| [06 · Self-check](labs/06_self_check.md) | 12 quick questions with answers, to check yourself | Everything | 10 min | Optional |
+| [07 · Rules file](labs/07_stretch_rules_file.md) | Write an `AGENTS.md` for a project you know | Context · memory · skills | 20 min | Stretch |
 
-About 2 hours for the five Must labs.
+About 2 h 40 min for the five Must labs. You don't need to know how to *build* RAG, MCP or agents yet: each gets its own lecture. This week is about knowing **what each one is for, and when to use it**.
 
 The labs use a **fictional** [Eastech intern handbook](data/eastech_intern_handbook.md). None of its rules are real.
 
@@ -43,16 +46,12 @@ Not homework. Small Colab notebooks that preview the later lectures. They run fr
 | [tiny_agent](extras/tiny_agent.ipynb) | A coding agent in a sandbox with a step limit and a tests-must-pass stop rule (agents lecture) |
 
 ## How to submit
-Post in the cohort channel **before the next lecture**:
-1. Lab 01: your three reflection lines.
-2. Lab 02: your table and one screenshot.
-3. Lab 03: both tables and your improved prompt.
-4. Lab 04: your design (PDF, slides or a photo of a clear drawing).
-5. One sentence: *the thing that surprised me most this week.*
+Post your filled [answer sheet](ANSWER_SHEET.md) in the cohort channel **before the next lecture**, with:
+- screenshots **S1–S5** (Lab 01), **S6** (Lab 02), **S7–S8** (Lab 03)
+- your Lab 04 design (PDF, slides or a clear photo)
+- your Lab 05 answers
 
-Lab 05 is for you; nobody grades it. Lab 06 is a stretch: post it if you do it.
-
-The next lecture opens with two or three of the designs and the most surprising chatbot breaks.
+The next lecture opens with the Lab 05 scenarios, two or three of your designs, and the best chatbot breaks.
 
 ## Read more
 * [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) · Anthropic
