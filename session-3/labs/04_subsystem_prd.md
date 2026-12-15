@@ -36,7 +36,7 @@ Eastech staff and your instructor review it together.
 | Criterion | Weak | Strong |
 |---|---|---|
 | **Evidence** | "Users want…" | Every problem and goal points to something Eastech said or showed you |
-| **Goals vs features** | "Goal: add AI ranking" | "Goal: first reply to every applicant within 2 days (today: about 2 weeks, per Eastech)" |
+| **Goals vs features** | "Goal: add AI ranking" | "Goal: 60% of each cohort get a first interview within 8 weeks of graduating (today: unknown, Eastech to share data)" |
 | **Scope** | Everything is in | Clear non-goals and at least one WON'T agreed with Eastech |
 | **Requirements** | Vague, passive, untestable | Numbered, active, each one testable |
 | **AI quality & safety** | "The AI will be accurate" | A ship gate (test set + pass bar), at least one safety rule, and a human approval point |

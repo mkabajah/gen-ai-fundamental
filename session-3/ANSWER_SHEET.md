@@ -20,7 +20,7 @@ Short answers are fine. One honest sentence beats a long copied paragraph.
 | Root | |
 | Build this instead / as well | |
 
-**Request 2 · AI writes all job descriptions**
+**Request 2 · AI rewrites every trainee's CV**
 
 | Step | Answer |
 |---|---|
@@ -31,7 +31,7 @@ Short answers are fine. One honest sentence beats a long copied paragraph.
 | Root | |
 | Build this instead / as well | |
 
-**Request 3 · WhatsApp interview reminder**
+**Request 3 · WhatsApp mock-interview reminder**
 
 | Step | Answer |
 |---|---|

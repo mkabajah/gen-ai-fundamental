@@ -9,20 +9,20 @@ For each request below, write a chain of "why?" questions until you reach a root
 
 The requests are **fictional** practice, not Eastech's real requests.
 
-1. "Add a button that imports a candidate's LinkedIn profile."
-2. "We want AI to write all our job descriptions."
-3. "Send every candidate a WhatsApp reminder the day before their interview."
+1. "Add a button that imports a trainee's LinkedIn profile."
+2. "We want AI to rewrite every trainee's CV."
+3. "Send every trainee a WhatsApp reminder the day before their mock interview."
 
 *Worked example (from the slides):*
 
 | Step | Answer |
 |---|---|
-| Request | "We need an AI chatbot on our careers page." |
-| Why? | Recruiters are flooded with candidate emails. |
-| Why? | Candidates keep asking: "What's my status?" |
-| Why? | After applying, they hear nothing back for weeks. |
-| Why? | Recruiters screen every CV by hand, so updates wait. |
-| **Root** | **Manual, slow screening.** A chatbot alone would only hide the symptom. Faster screening (Match) plus automatic status updates (Place) fixes the cause. |
+| Request | "We need a chatbot to help trainees find jobs." |
+| Why? | Trainees keep asking staff which jobs to apply for. |
+| Why? | Jobs are scattered across dozens of company sites. |
+| Why? | Nobody collects jobs and matches them to skills. |
+| Why? | Staff track jobs and trainees by hand in sheets. |
+| **Root** | **No shared, matched view of jobs and trainees.** A chatbot alone would only answer faster from the same mess. Collecting jobs (Intake), matching them to skills (Match) and tracking outcomes (Place) fixes the cause. |
 
 **Tip:** if your answer to "why?" is a feature ("because we don't have X"), you haven't gone deep enough. Keep asking.
 
@@ -32,13 +32,13 @@ Before you talk to Eastech staff, write **10 questions** for your subsystem. Map
 | Letter | What you need to learn | Example question |
 |---|---|---|
 | **S** · Success | What measurable result must improve? | "If this works, what number changes, and by how much?" |
-| **C** · Current workflow | How is the work done today, step by step? | "Walk me through the last CV you screened, from inbox to decision." |
+| **C** · Current workflow | How is the work done today, step by step? | "Walk me through how the last trainee found a job, step by step." |
 | **O** · Owners | Who uses it, who approves it, who pays for it? | "Who says yes before we release this?" |
 | **P** · Problems | What constraints block improvement? | "What data are we never allowed to use?" |
 | **E** · Evidence | What data will prove the solution worked? | "Where can we see today's numbers?" |
 
 Then add **2 edge-case questions** that *provoke* requirements instead of just asking for them. Remember from the slides: you can never be sure you have every requirement just by asking.
-*Examples:* "What should happen if the same person applies twice under two emails?" · "What if a CV is in Arabic and the job post is in English?"
+*Examples:* "What should happen if the same person applies twice under two emails?" · "What if a CV is in Arabic and the job post is in English?" · "What if a referrer leaves the company?"
 
 **Rules for good questions**
 * Ask about the past ("the last time…"), not the future ("would you like…"). People describe the past accurately and the future optimistically.

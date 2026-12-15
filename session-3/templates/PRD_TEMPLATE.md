@@ -18,9 +18,10 @@
 ## 3. Users & jobs to be done
 | User | JTBD (When… I want to… so I can… without…) | Source |
 |---|---|---|
-| Candidate | | |
-| Recruiter | | |
-| Hiring manager | | |
+| Trainee | | |
+| Referrer (inside a company) | | |
+| Mock interviewer (company volunteer) | | |
+| Eastech staff | | |
 
 ## 4. Goals
 | # | Goal (measurable) | Today | Target | By when | Source |
@@ -63,7 +64,7 @@
 ## 9. Success metrics
 - **Primary:** [the one number that says this worked]
 - **Secondary:** …
-- **Guardrail:** [what must NOT get worse, e.g. fairness, candidate complaints]
+- **Guardrail:** [what must NOT get worse, e.g. fairness, trainee complaints, referrer drop-out]
 
 ## 10. Edge cases & fallbacks
 | Situation | What the system does |

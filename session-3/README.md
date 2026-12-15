@@ -15,7 +15,17 @@ When AI can write the code, the scarce skill is knowing **what** to build and wr
 | **The PRD** | Product, design and engineering pull in different directions because nothing is written down |
 
 ## The projects
-* **Team project · Eastech Recruitment System.** Teams of 5. Each team owns one subsystem: **Intake, Enhance, Match, Coach or Place**. All five share one database. Your client is **Eastech staff and your instructor**. The project runs until the end of the course and you present it at **Demo Day**.
+* **Team project · Eastech Recruitment System.** A platform that connects jobs at partner companies with the people Eastech trains: it crawls jobs, helps trainees find the right ones, improves and evaluates their CVs, connects them with referrers inside companies, runs mock interviews with company volunteers, and shows Eastech which training to provide next.
+  Teams of 5. Each team owns one subsystem. All five share one database.
+
+  | Subsystem | What it does | Used by |
+  |---|---|---|
+  | **Intake** | Crawl open jobs from partner companies and job boards; onboard trainee profiles | Eastech staff, trainees |
+  | **Enhance** | Improve CVs, evaluate skills, show each trainee their gaps | Trainees |
+  | **Match** | Match trainees to jobs; connect them with referrers inside the company | Trainees, referrers |
+  | **Coach** | Mock interviews with volunteers from companies; interview prep and scheduling | Trainees, mock interviewers |
+  | **Place** | Track applications and hires; metrics that show which training Eastech should provide | Eastech staff |
+ Your client is **Eastech staff and your instructor**. The project runs until the end of the course and you present it at **Demo Day**.
 * **Personal project · your website.** Your proof of work for recruiters. It runs in parallel, at your own pace. Ship it as early as you can, and no later than Demo Day.
 
 ## Homework (this week)
